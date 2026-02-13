@@ -1,0 +1,100 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** fonts **********************/
+@font-face {
+  font-family: "jersey_m54regular";
+  src: url("fonts/jersey_m54-webfont.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+/*************** farver *********************/
+h1 {
+  color: darkblue;
+  margin-block: 1.7rem;
+  font-family: "jersey_m54regular", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+p {
+  max-width: 65ch;
+  margin-block: 2rem 1rem;
+}
+
+h2 {
+  color: rgb(243, 108, 214);
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+}
+
+h3 {
+  color: rgba(165, 42, 42, 0.629);
+}
+main {
+  max-width: 1200px;
+  margin: auto;
+  background-color: lightblue;
+  padding: 10px;
+}
+/*************** Logo *********************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem, 1.5rem;
+  background-color: lightblue;
+  box-shadow: 0 10px 10px black (0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: darkblue;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: rgb(243, 108, 214);
+}
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
